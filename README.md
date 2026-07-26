@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Selected works by Valeria Titova" width="100%">
+  <img src="./assets/cover-quantum-immortality.jpg" alt="Quantum Immortality by Valeria Titova" width="100%">
 </p>
 
 # Valeria Titova
@@ -30,29 +30,43 @@ Alongside my artistic practice, I develop visual concepts and AI production pipe
 <table>
 <tr>
 <td width="50%" valign="top">
-  <img src="./assets/psyche.jpg" alt="Psyche 3.0 — How High the Grass Grows" width="100%">
-  <h3>Psyche / Psyche 3.0</h3>
-  <p>An ongoing project about the unstable boundary between the physical body and its digital representation. Personal and cultural memory, interfaces, social masks and machine errors form a multilayered language resembling collage and assemblage.</p>
-  <p><i>NUR, Tsifergauz, SŒNYA Gallery, Inside Show · 2025–ongoing</i></p>
+  <img src="./assets/psyche-3.jpg" alt="Psyche 3.0, NUR, 2025" width="100%">
+  <h3>Psyche 3.0</h3>
+  <p>A series of generative videos about the vulnerable self projected outward through emojis, filters and interfaces. Fragmented images, digital noise and layered compositions form a visual language between the private and the public, body and data.</p>
+  <p><i>Birch Prompt · NUR, Kazan and Moscow · 2025</i></p>
 </td>
 <td width="50%" valign="top">
-  <img src="./assets/quantum.jpg" alt="Quantum Immortality" width="100%">
+  <img src="./assets/quantum-immortality.jpg" alt="Quantum Immortality, 2025" width="100%">
   <h3>Quantum Immortality</h3>
   <p>A nonlinear chronicle in which glitch becomes an ontological principle: not a technical defect, but an error that keeps experience permanently unfinished.</p>
-  <p><i>Tsifergauz · D/G/TAL RA/N · 2025</i></p>
+  <p><i>Birch Prompt · Tsifergauz · D/G/TAL RA/N · 2025</i></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <img src="./assets/timeliness.jpg" alt="Timeliness" width="100%">
-  <h3>Timeliness</h3>
-  <p>A generative video structured around dates that divide life into “before” and “after”. Image-making becomes both a record of uncertainty and a way to preserve a connection with oneself.</p>
-  <p><i>AdVita Foundation · 2024–2026</i></p>
+  <img src="./assets/how-high-the-grass-grows.jpg" alt="Psyche 3.0: How High the Grass Grows, 2025" width="100%">
+  <h3>Psyche 3.0: How High the Grass Grows</h3>
+  <p>A generative video moving through the fragile landscape of memory in the digital age: lost accounts, short-lived memes and the paradox of an internet that supposedly remembers everything.</p>
+  <p><i>SŒNYA Gallery, Rotterdam · 2025</i></p>
 </td>
 <td width="50%" valign="top">
-  <img src="./assets/past-future.jpg" alt="The Past Is Not the Future" width="100%">
+  <img src="./assets/psyche-symbiosis.jpg" alt="Psyche: Symbiosis, 2025" width="100%">
+  <h3>Psyche: Symbiosis</h3>
+  <p>A chapter of Psyche examining pseudo-organic structures inside digital systems and the possibility of computational forms with their own fragile plasticity and signs of emotional life.</p>
+  <p><i>Birch Prompt · Inside Show Gallery · 2025</i></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <img src="./assets/timeliness.jpg" alt="Timeliness, 2024" width="100%">
+  <h3>Timeliness</h3>
+  <p>A generative video built around dates that split life into “before” and “after”. Created during diagnosis and treatment, the images became a source of support and a way to stay connected with oneself.</p>
+  <p><i>AdVita Foundation · work created in 2024; exhibited 2024–2026</i></p>
+</td>
+<td width="50%" valign="top">
+  <img src="./assets/past-is-not-the-future.jpg" alt="The Past Is Not the Future, 2023" width="100%">
   <h3>The Past Is Not the Future</h3>
-  <p>A generative work about time, labour and changing professions. People and professions flow through an hourglass while every grain remains inside: no lived time disappears without a trace.</p>
+  <p>A generative work about time and changing professions. People and occupations move through an hourglass, while every grain remains inside: no lived time disappears without a trace.</p>
   <p><i>Generative Gallery × VK Prostor · Ostankino Tower · 2023</i></p>
 </td>
 </tr>
