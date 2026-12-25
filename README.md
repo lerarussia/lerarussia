@@ -6,7 +6,7 @@
 
 ### AI artist · creative director · researcher · lecturer
 
-[Русский](#русский) · [Portfolio EN](https://drive.google.com/file/d/1qk3j__WE4tuRm6BAccjETgujojO7xR01/view) · [Portfolio RU](https://drive.google.com/file/d/1w-6Y5kli1amU6dUpyK7-uMYf2NYBczms/view) · [CV](https://drive.google.com/file/d/1Eya6Kn8CtLouLcnLhgXFbWD_fgw-261w/view)
+[Русский](#русский) · [Website / Сайт](https://lerarussia.ru/) · [Portfolio EN](https://drive.google.com/file/d/1qk3j__WE4tuRm6BAccjETgujojO7xR01/view) · [Portfolio RU](https://drive.google.com/file/d/1w-6Y5kli1amU6dUpyK7-uMYf2NYBczms/view) · [CV](https://drive.google.com/file/d/1Eya6Kn8CtLouLcnLhgXFbWD_fgw-261w/view)
 
 <table>
 <tr>
@@ -24,6 +24,44 @@ Alongside my artistic practice, I develop visual concepts and AI production pipe
 </td>
 </tr>
 </table>
+
+## 2026 highlights
+
+**Four art residencies · Eight documented exhibitions and presentations · Three major installation projects**
+
+In 2026, my practice expanded from screen-based generative art into physical and transmedia installations, site-responsive research, analogue projection and Art & Science.
+
+### Exhibitions and installations
+
+- **[DATA:CROSS-SECTION](https://lerarussia.ru/exhibition-data-sreza.html)** — transmedia installation at *Boundaries of Vulnerability*, Pirogov University, Moscow; 28 November 2026. Printed lightbox, physical model and interactive digital archive.
+- **[Pygmalion’s Fitting Room](https://lerarussia.ru/exhibition-cosmoscow.html)** — multimedia installation for Lamoda at Cosmoscow, Moscow, in collaboration with curator Daria Tishkova.
+- **[A Window into Memory](https://lerarussia.ru/exhibition-okno-v-pamyat.html)** — a series of 50 images presented as analogue slide projections onto textile, ZIL Cultural Centre, Moscow.
+- **[Psyche: The Spindle of Time](https://lerarussia.ru/exhibition-suzdal.html)** — *At the River There Are Two Banks*, Collider / MIRA Centre, Suzdal.
+- **[Self-Assembly Code](https://lerarussia.ru/exhibition-samara.html)** — Museum Night, Gallery 419, Samara.
+- **[Russian Code](https://solyanka.vzmoscow.ru/russkiy-kod)** — group exhibition, Solyanka Gallery, Moscow, 26 June–26 July.
+- **[Psyche: Symbiosis](https://lerarussia.ru/exhibition-videodrome.html)** — VIDEODROME, Okhra Gallery, Saint Petersburg, 17–18 January.
+- **[Timeliness](https://advita.ru/novosti/fund/v-den-borby-protiv-raka-my-proveli-lektsiyu-podderzhka-kak-iskusstvo-)** — AdVita Foundation, Saint Petersburg (exhibitions 2024–2026; public lecture in 2026).
+
+### Art residencies and research
+
+| Residency | Location |
+|---|---|
+| [Sopka](https://lerarussia.ru/residence-sopka.html) | Magadan — Rynda Cultural and Exhibition Centre |
+| [TwinPlyos: House Without a Network](https://lerarussia.ru/residence-twinples.html) | Kasimovka, Ivanovo Region |
+| [Anatomy of Discoveries](https://lerarussia.ru/residence-anatomy.html) | Pirogov University, Moscow — Art & Science |
+| [Sortavala](https://lerarussia.ru/residence-sortavala.html) | Sortavala, Republic of Karelia |
+
+### Education, public programmes and media
+
+- Enrolled in the **Media Art master's programme at Central University** (2026–2028); participant in AI Mindset LAB (2026).
+- Public programmes: T-Dvor / T-Bank, CIPR / IVA / DeCIPRaland, Museum of Moscow and the AdVita Foundation.
+- Selected coverage and interviews: Snob (including the ArtAct feature with five works), The Blueprint, BURO., Afisha, Rossiyskaya Gazeta, Radio Kultura and VATNIKSTAN. [Media archive](https://lerarussia.ru/media.html).
+
+### Artistic research infrastructure
+
+Developed a personal agent-based Artist Operating System for research, international opportunities, project development and institutional communication. In one week in December 2026, the workflow supported 10 international open-call applications and 13 gallery outreach messages. These figures describe completed outreach, not selection results.
+
+[Full exhibition archive](https://lerarussia.ru/exhibitions.html) · [Residencies](https://lerarussia.ru/residencies.html) · [Biography](https://lerarussia.ru/about.html)
 
 ## Selected projects
 
@@ -76,7 +114,7 @@ Alongside my artistic practice, I develop visual concepts and AI production pipe
 
 `Zaryadye` · `NUR Festival` · `blazar` · `Tsifergauz` · `SŒNYA Gallery, Rotterdam` · `Outline Festival` · `Generative Gallery` · `VK Prostor` · `Ostankino Tower`
 
-Recent presentations include **At the River There Are Two Banks**, Collider, Suzdal (2026); **Psyche: Spindle of Time / Quantum Immortality**, Tsifergauz, D/G/TAL RA/N (2025); **Birch Prompt / Psyche 3.0**, NUR, Kazan and Moscow (2025); **SILA SVETA × Outline** (2025); and **Pirogov–Petrovsky**, Zaryadye (2024).
+Additional presentations include **[The Formula of Safety in the Digital World](https://forumsoc.ru/press-center/forum-news/1978/)**, Cyberculture / Russian Cybersecurity Week, Moscow (2025); **Psyche: Spindle of Time / Quantum Immortality**, Tsifergauz, D/G/TAL RA/N (2025); **Birch Prompt / Psyche 3.0**, NUR, Kazan and Moscow (2025); **SILA SVETA × Outline** (2025); and **Pirogov–Petrovsky**, Zaryadye (2024).
 
 ## Artist Operating System
 
@@ -119,5 +157,20 @@ Open to exhibitions, commissions, collaborations, speaking engagements and educa
 Моя практика включает генеративные изображения, AI-видео, анимацию, инсталляции и экранные форматы. Нейросеть здесь не автономный автор, а медиум, через который я исследую культурные коды, коллективные образы и границы машинного зрения.
 
 Параллельно я разрабатываю визуальные концепции и AI-пайплайны для культурных институций, фестивалей, брендов, музыкантов и креативных команд, а также веду лекции, воркшопы и образовательные программы о генеративном искусстве, AI-видео, визуальной культуре, авторстве и творческих профессиях.
+
+### Достижения 2026 года
+
+**4 художественные резиденции · 8 подтверждённых выставочных проектов и показов · 3 крупные инсталляции**
+
+Практика расширилась от экранного генеративного искусства к физическим объектам, текстилю, аналоговой проекции, интерактивным архивам, Art & Science и исследованию локальных контекстов.
+
+- **Выставки:** «ДАТА:СРЕЗА» — Пироговский университет; «Примерочная Пигмалиона» — Cosmoscow × Lamoda; «Окно в память» — КЦ ЗИЛ; «Психея. Веретено времени» — «Коллайдер», МИРА центр, Суздаль; «Код самосборки» — Галерея 419, Самара; «Русский код» — Галерея Солянка; «Психея. Симбиоз» — VIDEODROME, галерея «Охра»; «Своевременность» — фонд AdVita.
+- **Резиденции:** «Сопка» (Магадан), «Сортавала» (Карелия), TwinПлёс (Ивановская область), «Анатомия открытий» (Пироговский университет).
+- **Образование:** магистратура «Медиаискусство» Центрального университета (с 2026 года), лаборатория AI Mindset LAB.
+- **Публичные программы:** Т-Двор / Т-Банк, ЦИПР, Музей Москвы, фонд AdVita.
+- **Медиа:** «Сноб» (включая спецпроект «АртАкт» с пятью работами), The Blueprint, BURO., «Афиша», «Российская газета», Радио Культура, VATNIKSTAN.
+- **Исследовательская инфраструктура:** разработка персональной агентной системы художественной практики; за одну неделю в декабре — 10 поданных международных заявок и 13 обращений в зарубежные галереи (без учёта результатов отбора).
+
+[Выставки](https://lerarussia.ru/exhibitions.html) · [Резиденции](https://lerarussia.ru/residencies.html) · [Медиа](https://lerarussia.ru/media.html) · [О художнице](https://lerarussia.ru/about.html)
 
 **[Портфолио](https://drive.google.com/file/d/1w-6Y5kli1amU6dUpyK7-uMYf2NYBczms/view)** · **[CV](https://drive.google.com/file/d/1Eya6Kn8CtLouLcnLhgXFbWD_fgw-261w/view)** · **[Семь универсальных скиллов для художников](https://github.com/lerarussia/valeria-ai-art-skills/blob/main/README_RU.md)**
